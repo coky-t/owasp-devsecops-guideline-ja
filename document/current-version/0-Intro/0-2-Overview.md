@@ -19,11 +19,11 @@ DevOps は、自動化、継続的インテグレーション、継続的デリ�
 - **コンテナセキュリティ** — イメージおよびそのベースイメージをスキャンして堅牢化します。イメージが公開された後に新たな CVE が現れることがあるため、コンテナスキャンはビルド時に実行するだけでなく、レジストリに対しても継続的に実行すべきです。
 - **サプライチェーンセキュリティ** — SBOM を生成し、アーティファクトに署名し、ビルド来歴を生成します (SLSA)。署名付き来歴は、リリースアーティファクトが意図したソースから意図したパイプラインによってビルドされたことを検証され、本番前に改竄を捕捉します。SolarWinds 攻撃 (2020) ではビルドプロセスに悪意のあるコードが注入されましたが、署名付き来歴であればその異常を検証可能な記録として作成されたでしょう。
 - **IAST / DAST** — 実行中のアプリケーションを対話的かつ動的にテストします。IAST はテスト時にアプリケーションを計装して、詳細かつノイズの少ない結果を得ます。DAST は攻撃者のように外部から探査します。
-- **API security** — discover, test, and protect APIs. REST and GraphQL surfaces are often undertested; dedicated API security tools enumerate endpoints from specs, traffic, or code and fuzz them for the OWASP API Top 10.
-- **CNAPP / cloud-native security** — protect cloud and Kubernetes workloads at runtime. CNAPP platforms (CSPM + CWPP + CIEM + KSPM) give a unified view of misconfigurations, vulnerable workloads, excessive permissions, and runtime threats.
-- **Continuous monitoring and vulnerability management** — aggregate, prioritize, and remediate findings over time. A vulnerability management process with defined SLAs (e.g., critical CVEs within 7 days, high within 30) closes the loop between detection and fix.
-- **Compliance checks** — continuously verify controls against policy and regulation using policy-as-code tools so compliance state is always known, not discovered at audit time.
-- **AI-assisted development guardrails** — apply the same scanning gates to AI-generated code, restrict what coding agents and MCP servers can access, and verify suggested dependencies. See [IDE and AI-Assisted Development Security](../2-Process/2-2-Develop/2-2-2-IDE-and-AI-assisted-development.md).
+- **API セキュリティ** — API を発見し、テストし、保護します。REST や GraphQL のサーフェスはテストされていないことがよくあります。専用の API セキュリティツールは仕様、トラフィック、あるいはコードからエンドポイントを列挙し、OWASP API Top 10 に基づいてそれらをファジングします。
+- **CNAPP / クラウドネイティブセキュリティ** — 実行時にクラウドおよび Kubernetes ワークロードを保護します。CNAPP プラットフォーム (CSPM + CWPP + CIEM + KSPM) は、設定ミス、脆弱なワークロード、過剰なパーミッション、実行時の脅威についての統合的なビューを与えます。
+- **継続的な監視と脆弱性管理** — 検出されたものを経時的に集約し、優先順位付け、改善します。SLA (例: 重大な CVE は 7 日以内、高は 30 日以内) で定義された脆弱性管理プロセスが検出と修正の間のループを完結します。
+- **コンプライアンスチェック** — Policy-as-Code ツールを使用してポリシーと規制に対するコントロールを継続的に検証し、コンプライアンス状態が監査時に発見されるのではなく、常に把握されるようにします。
+- **AI 支援開発のガードレール** — AI が生成したコードに同じスキャンゲートを適用して、コーディングエージェントや MCP サーバーがアクセスできるものを制限したり、提案された依存関係を検証します。[IDE と AI 支援開発セキュリティ](../2-Process/2-2-Develop/2-2-2-IDE-and-AI-assisted-development.md) を参照してください。
 
 ## The secure pipeline at a glance
 
