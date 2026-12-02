@@ -108,6 +108,7 @@ CI/CD は SecOps にとって有利であり、セキュリティ対策やコン
     - [2-4-4-API セキュリティ (API-Security)](current-version/2-Process/2-4-Test/2-4-4-API-Security.md)
     - [2-4-5-構成ミスチェック (Misconfiguration-Check)](current-version/2-Process/2-4-Test/2-4-5-Misconfiguration-Check.md)
     - [2-4-6-AI/LLM アプリケーションセキュリティテスト (AI-LLM-Application-Security-Testing)](current-version/2-Process/2-4-Test/2-4-6-AI-LLM-Application-Security-Testing.md)
+    - [2-4-7-ファズテスト (Fuzz-Testing)](current-version/2-Process/2-4-Test/2-4-7-Fuzz-Testing.md)
   - [2-5-リリース (Release)](current-version/2-Process/2-5-Release)
     - [2-5-1-リリース (Release)](current-version/2-Process/2-5-Release/2-5-1-Release.md)
   - [2-6-デプロイ (Deploy)](current-version/2-Process/2-6-Deploy)
